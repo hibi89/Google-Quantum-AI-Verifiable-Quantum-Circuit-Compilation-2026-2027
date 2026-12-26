@@ -22,7 +22,7 @@ A compiler for the benchmark phase **exp(2πi / √x)**, for integer x from 1 th
 | Phase rotations | 37 | 37 | 36 |
 | Worst error / tolerance, numerical model | — | 0.734375 | 0.84375 |
 
-The numerical model evaluated **3,133,452** inputs. The maximum occurred at x=1. V2 trades some unused error margin for a smaller circuit. For v1, 512 smoke shots passed. For v2, the supplied simulator passed 3,133,696 shots (one per input including 244 extra inputs), including phase error, input restoration and scratch cleanup. Its one-shot local circuit cost was 576,356.10. The 64-shot evaluation is separate. This is not a leaderboard result.
+The numerical model evaluated **3,133,452** inputs. The maximum occurred at x=1. V2 trades some unused error margin for a smaller circuit. For v1, 512 smoke shots passed. For v2, the supplied simulator passed 3,133,696 shots (one per input including 244 extra inputs), including phase error, input restoration and scratch cleanup. Its one-shot local circuit cost was 576,356.10. The standard local verification then passed all 200,540,928 shots (3,133,452 inputs × 64 repetitions). Worst error / tolerance was 0.84375 at x=1 and the measured cost was 576,356.10, matching the one-shot run. This is not a leaderboard result.
 
 ## Reproduction
 
