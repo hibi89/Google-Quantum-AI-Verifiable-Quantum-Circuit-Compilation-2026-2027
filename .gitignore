@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.local
+*.log
+*.kmb
+*.kmx
+*.npz
+*.zip
+.env*
